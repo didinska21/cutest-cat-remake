@@ -33,6 +33,28 @@ Around the kitten, the room is kept warm and quiet so the cat stays the hero:
 a window with pale curtains and a low sun, a potted plant, a framed heart on
 the wall, and a scatter of floating hearts and sparkles.
 
+### How the scene is painted
+
+`main.py` draws back to front in layers:
+
+1. **The room** — a vertical cream-to-peach gradient wall, the window (sky,
+   sun disc with a soft halo, a small cloud, tied-back curtains on a rod), the
+   framed heart picture, floating hearts and four-point sparkles, then the
+   wooden floor and the oval braided rug with its concentric stitched rings.
+2. **The kitten** — a soft shadow on the rug, the curled striped tail, the
+   sitting body with a cream belly, the raised reaching arm and its paw with
+   pink toe beans, the two front paws, and the big round head: ears with pink
+   inners and tiny tufts, forehead and cheek stripes, muzzle, blush, nose,
+   mouth, whiskers, and the large glossy eyes. A red collar with a golden bell
+   finishes the portrait.
+3. **The yarn** — the pink ball with its wrapped strand arcs sits at the lower
+   right, and one loose strand curls up through the air to the raised paw, the
+   playful moment the whole picture is about.
+
+Every shape is filled with span-based raster helpers (ellipses, rounded
+rectangles, polygons, thick polylines) on a 2048 × 2048 canvas; the finished
+canvas is box-downsampled to 1024 × 1024 and encoded as a PNG with `zlib`.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
